@@ -2,7 +2,9 @@
 
 Materials for the **Hands-on Scientific Machine Learning** summer school.
 
-Prepared by Vijay Nandurdikar (TA) · Organisers: Dr Miguel Beneitez, Dr Tim Tang & Dr Saleh Rezaeiravesh
+Materials prepared by Vijay Nandurdikar (TA) · Spin-up session led by Sergio Angelini & Nianzhi Hang (TAs)
+
+Organisers: Dr Miguel Beneitez, Dr Tim Tang & Dr Saleh Rezaeiravesh · The University of Manchester
 
 ## Pre-course: Python for ML Spin-Up
 
