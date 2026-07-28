@@ -2,6 +2,8 @@
 
 Materials for the **Hands-on Scientific Machine Learning** summer school.
 
+Prepared by Vijay Nandurdikar (TA) · Organisers: Dr Miguel Beneitez, Dr Tim Tang & Dr Saleh Rezaeiravesh
+
 ## Pre-course: Python for ML Spin-Up
 
 A beginner-friendly notebook to get everyone up to speed before the course starts. No prior Python experience needed.
