@@ -1,2 +1,32 @@
-# Summer-School-Hands-on-Scientific-Machine-Learning
+# Summer School: Hands-on Scientific Machine Learning
 
+Materials for the **Hands-on Scientific Machine Learning** summer school.
+
+## Pre-course: Python for ML Spin-Up
+
+A beginner-friendly notebook to get everyone up to speed before the course starts. No prior Python experience needed.
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VijayN10/Summer-School-Hands-on-Scientific-Machine-Learning/blob/main/Python_for_ML_Spin_Up.ipynb)
+
+**What it covers:**
+
+1. Just enough Python — variables, lists, loops, functions
+2. Estimating π with a Monte Carlo simulation
+3. NumPy and Matplotlib basics
+4. Training a small neural network to learn sin(x) with PyTorch
+5. CPUs, GPUs, and parallelism (the big picture)
+6. Reading error messages and debugging
+7. A final challenge to test yourself
+
+## How to run
+
+**Recommended:** click the Colab badge above — everything runs in your browser, nothing to install.
+
+**Locally (optional):**
+
+```bash
+git clone https://github.com/VijayN10/Summer-School-Hands-on-Scientific-Machine-Learning.git
+cd Summer-School-Hands-on-Scientific-Machine-Learning
+pip install jupyter numpy matplotlib torch
+jupyter notebook Python_for_ML_Spin_Up.ipynb
+```
