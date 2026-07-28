@@ -1,8 +1,11 @@
+<img src="assets/uom.jpeg" alt="The University of Manchester" width="220">
+
 # Summer School: Hands-on Scientific Machine Learning
 
 Materials for the **Hands-on Scientific Machine Learning** summer school.
 
-Materials prepared by Vijay Nandurdikar (TA) · Spin-up session led by Sergio Angelini & Nianzhi Hang (TAs)
+Spin-up session led by Sergio Angelini & Nianzhi Hang
+Materials prepared by Vijay Nandurdikar · 
 
 Organisers: Dr Miguel Beneitez, Dr Tim Tang & Dr Saleh Rezaeiravesh · The University of Manchester
 
