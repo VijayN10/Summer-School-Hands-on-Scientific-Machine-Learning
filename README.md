@@ -14,9 +14,9 @@ A beginner-friendly notebook to get everyone up to speed before the course start
 
 1. Just enough Python — variables, lists, loops, functions
 2. Estimating π with a Monte Carlo simulation
-3. NumPy and Matplotlib basics
+3. NumPy, Matplotlib, and SciPy basics
 4. Training a small neural network to learn sin(x) with PyTorch
-5. CPUs, GPUs, and parallelism (the big picture)
+5. CPUs, GPUs, and parallelism — including hands-on shared-memory (OpenMP-style multiprocessing) and message-passing (MPI with mpi4py) exercises, plus a JAX GPU demo
 6. Reading error messages and debugging
 7. A final challenge to test yourself
 
@@ -29,6 +29,6 @@ A beginner-friendly notebook to get everyone up to speed before the course start
 ```bash
 git clone https://github.com/VijayN10/Summer-School-Hands-on-Scientific-Machine-Learning.git
 cd Summer-School-Hands-on-Scientific-Machine-Learning
-pip install jupyter numpy matplotlib torch
+pip install jupyter numpy scipy matplotlib torch jax
 jupyter notebook Python_for_ML_Spin_Up.ipynb
 ```
