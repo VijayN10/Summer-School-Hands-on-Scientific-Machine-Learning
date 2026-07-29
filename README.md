@@ -36,3 +36,7 @@ cd Summer-School-Hands-on-Scientific-Machine-Learning
 pip install jupyter numpy scipy matplotlib torch jax
 jupyter notebook Python_for_ML_Spin_Up.ipynb
 ```
+
+---
+
+<sub>Licensed under the [MIT License](LICENSE) — free to use and adapt with attribution.</sub>
