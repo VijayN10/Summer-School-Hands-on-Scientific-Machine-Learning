@@ -26,8 +26,6 @@ A beginner-friendly notebook to get everyone up to speed before the course start
 
 ## How to run
 
-**Pre-course (recommended):** click the Colab badge above — everything runs in your browser, nothing to install.
-
 **During the school — MaSC portal:**
 
 1. Log in to the [MaSC portal](https://masc-portal.soe.manchester.ac.uk) (on campus or UoM VPN) and start a Jupyter session.
@@ -35,7 +33,9 @@ A beginner-friendly notebook to get everyone up to speed before the course start
 3. Copy the notebook to your home folder (the shared folder is read-only): `cp ~/ml-summer-school-2026/Python_for_ML_Spin_Up.ipynb ~/`
 4. Open your copy and select the **"ML Summer School 2026"** kernel — all packages are preinstalled.
 
-GPU work on MaSC runs through short Slurm batch jobs (only 4 GPUs are shared by everyone — keep jobs short). Section 5 of the notebook walks through it.
+GPU work on MaSC runs through short Slurm batch jobs (keep jobs short). Section 5 of the notebook walks through it.
+
+**Colab (optional):** click the Colab badge above — everything runs in your browser, nothing to install.
 
 **Locally (optional):**
 
