@@ -28,12 +28,13 @@ A beginner-friendly notebook to get everyone up to speed before the course start
 
 **During the school — MaSC portal:**
 
-1. Log in to the [MaSC portal](https://masc-portal.soe.manchester.ac.uk) (on campus or UoM VPN) and start a Jupyter session.
-2. In the file browser, open `ml-summer-school-2026` (the shared course folder). If it's missing, run in a Terminal: `ln -s /mnt/projects/ml-summer-school-2026 ~/ml-summer-school-2026` and refresh.
-3. Copy the notebook to your home folder (the shared folder is read-only): `cp ~/ml-summer-school-2026/Python_for_ML_Spin_Up.ipynb ~/`
-4. Open your copy and select the **"ML Summer School 2026"** kernel — all packages are preinstalled.
+1. Log in to the [MaSC portal](https://masc-portal.soe.manchester.ac.uk) (on campus or UoM VPN).
+2. At the *Server Options* screen choose **4 CPU cores** and **0 GPUs**, then start the session. (To change later: **File → Hub Control Panel → Stop My Server**, then restart.)
+3. In the file browser, open `ml-summer-school-2026` (the shared course folder). If it's missing, run in a Terminal: `ln -s /mnt/projects/ml-summer-school-2026 ~/ml-summer-school-2026` and refresh.
+4. Copy the notebook to your home folder (the shared folder is read-only): `cp ~/ml-summer-school-2026/Python_for_ML_Spin_Up.ipynb ~/`
+5. Open your copy and select the **"Python (ML Summer School 2026)"** kernel — all packages are preinstalled.
 
-GPU work on MaSC runs through short Slurm batch jobs (keep jobs short). Section 5 of the notebook walks through it.
+GPU work runs through short Slurm batch jobs — the portal has only 4 GPUs in total, so please don't hold one in a notebook session. Section 5 of the notebook walks through it.
 
 **Colab (optional):** click the Colab badge above — everything runs in your browser, nothing to install.
 
